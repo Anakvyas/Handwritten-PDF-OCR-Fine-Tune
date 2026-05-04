@@ -1,0 +1,4 @@
+__pycache__/
+myvenv/
+trained_models/
+.DS_store

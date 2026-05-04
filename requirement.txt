@@ -1,0 +1,10 @@
+gradio
+google-cloud-vision
+matplotlib
+numpy
+Pillow
+PyMuPDF
+seaborn
+sentencepiece
+torch
+transformers
